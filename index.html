@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Learning Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1 id="title">📚 KIDS LEARNING WEBSITE</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#join">Join</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Learn With Fun! 🎓</h2>
+
+    <p id="welcome">
+        Welcome to our Kids Learning Website!
+    </p>
+
+    <button onclick="changeWelcome()">Change Message</button>
+    <button onclick="toggleTheme()">Toggle Theme</button>
+</section>
+
+<section class="container" id="subjects">
+
+    <h2>📖 Popular Subjects</h2>
+
+    <div class="subjects">
+
+        <div class="subject"
+             onmouseover="subjectOver(this)"
+             onmouseout="subjectOut(this)">
+
+            <h3>🔢 Mathematics</h3>
+            <p>Learn numbers and calculations.</p>
+
+            <button onclick="selectSubject('Mathematics')">
+                Select
+            </button>
+        </div>
+
+        <div class="subject"
+             onmouseover="subjectOver(this)"
+             onmouseout="subjectOut(this)">
+
+            <h3>🔬 Science</h3>
+            <p>Explore the world of science.</p>
+
+            <button onclick="selectSubject('Science')">
+                Select
+            </button>
+        </div>
+
+        <div class="subject"
+             onmouseover="subjectOver(this)"
+             onmouseout="subjectOut(this)">
+
+            <h3>📚 English</h3>
+            <p>Improve reading and vocabulary.</p>
+
+            <button onclick="selectSubject('English')">
+                Select
+            </button>
+        </div>
+
+    </div>
+
+    <p id="selected">No subject selected</p>
+
+</section>
+
+<section class="container" id="join">
+
+    <h2>👩‍🎓 Join Learning Community</h2>
+
+    <form id="learningForm">
+
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <select id="subject">
+            <option>Mathematics</option>
+            <option>Science</option>
+            <option>English</option>
+        </select>
+
+        <button type="submit">Join Now</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</section>
+
+<section class="container">
+
+    <h2>⌨ Keyboard Event</h2>
+
+    <p>Press any key on your keyboard.</p>
+
+    <p id="key">Waiting for key...</p>
+
+</section>
+
+<footer>
+    <p>© 2026 Kids Learning Website</p>
+    <p>HTML | CSS | JavaScript DOM Events</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
